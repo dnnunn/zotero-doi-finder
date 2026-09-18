@@ -1,7 +1,7 @@
 {
   "manifest_version": 2,
   "name": "DOI and Abstract Finder",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "description": "A Zotero plugin to find and add missing DOI numbers and abstracts to references",
   "author": "David Nunn",
   "homepage_url": "https://github.com/dnnunn/zotero-doi-finder#readme",
@@ -13,7 +13,7 @@
     "zotero": {
       "id": "doifinder@zotero.org",
       "strict_min_version": "7.0.0",
-      "strict_max_version": "9.0.*",
+      "strict_max_version": "10.0.*",
       "update_url": "https://raw.githubusercontent.com/dnnunn/zotero-doi-finder/main/update.json"
     }
   }
